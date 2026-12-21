@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "email": "arjun@example.com",
+        "phone": "9876543210",
+        "address": {"city": "Hyderabad"},
+        "company": {"name": "Tech Solutions"}
+    },
+    {
+        "id": 2,
+        "email": "priya@example.com",
+        "phone": "9876543211",
+        "address": {"city": "Mumbai"},
+        "company": {"name": "Digital Works"}
+    },
+    {
+        "id": 3,
+        "email": "rahul@example.com",
+        "phone": "9876543212",
+        "address": {"city": "Delhi"},
+        "company": {"name": "Code Labs"}
+    },
+    {
+        "id": 4,
+        "email": "ananya@example.com",
+        "phone": "9876543213",
+        "address": {"city": "Chennai"},
+        "company": {"name": "AI Solutions"}
+    },
+    {
+        "id": 5,
+        "email": "kiran@example.com",
+        "phone": "9876543214",
+        "address": {"city": "Pune"},
+        "company": {"name": "Web Technologies"}
+    }
+]

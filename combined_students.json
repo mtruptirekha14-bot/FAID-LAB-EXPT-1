@@ -1,0 +1,107 @@
+[
+    {
+        "id": 1,
+        "name": "Arjun",
+        "marks": {
+            "math": 85,
+            "science": 90,
+            "english": 78,
+            "computer": 95
+        },
+        "total": 348,
+        "percentage": 87.0,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Sincere@april.biz",
+            "phone": "1-770-736-8031 x56442",
+            "city": "Gwenborough",
+            "company": "Romaguera-Crona",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Priya",
+        "marks": {
+            "math": 75,
+            "science": 80,
+            "english": 88,
+            "computer": 92
+        },
+        "total": 335,
+        "percentage": 83.75,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Shanna@melissa.tv",
+            "phone": "010-692-6593 x09125",
+            "city": "Wisokyburgh",
+            "company": "Deckow-Crist",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Rahul",
+        "marks": {
+            "math": 45,
+            "science": 50,
+            "english": 55,
+            "computer": 60
+        },
+        "total": 210,
+        "percentage": 52.5,
+        "grade": "D",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Nathan@yesenia.net",
+            "phone": "1-463-123-4447",
+            "city": "McKenziehaven",
+            "company": "Romaguera-Jacobson",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Ananya",
+        "marks": {
+            "math": 95,
+            "science": 92,
+            "english": 90,
+            "computer": 98
+        },
+        "total": 375,
+        "percentage": 93.75,
+        "grade": "A+",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Julianne.OConner@kory.org",
+            "phone": "493-170-9623 x156",
+            "city": "South Elvis",
+            "company": "Robel-Corkery",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Kiran",
+        "marks": {
+            "math": 65,
+            "science": 70,
+            "english": 72,
+            "computer": 68
+        },
+        "total": 275,
+        "percentage": 68.75,
+        "grade": "C",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Lucio_Hettinger@annie.ca",
+            "phone": "(254)954-1289",
+            "city": "Roscoeview",
+            "company": "Keebler LLC",
+            "data_source": "API"
+        }
+    }
+]
